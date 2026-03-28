@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath, amssymb}
+\usepackage{hyperref}
+
+\title{A Deterministic Baseline Comparison Method for Process-State Integrity Monitoring}
+\author{J. M. Bookbinder \\ Witness Grade Analytics (WGA) \\ Atlanta, Georgia, USA}
+\date{March 27, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+All claims in this paper are contingent on artifact verification. No claim is authoritative without a corresponding run bundle and decision receipt.
+\end{abstract}
+
+\section{Introduction}
+
+Process-level monitoring is commonly used for system integrity validation \cite{posix_ps,bookbinder2026capacity,bookbinder2026replay}. However, direct comparison of raw process listings introduces instability due to transient system activity.
+
+\section{Method}
+
+Define a baseline process set $B$ and observed set $O$.
+
+\[
+\Delta^+ = O \setminus B, \quad \Delta^- = B \setminus O
+\]
+
+Decision rule:
+
+\[
+\text{HALT if } |\Delta^-| > 0,\quad
+\text{INCOMPLETE if baseline missing},\quad
+\text{PASS otherwise}
+\]
+
+\section{Conclusion}
+
+Deterministic baseline comparison provides replay-verifiable integrity validation without reliance on narrative interpretation.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
+

@@ -1,0 +1,7 @@
+{
+  "artifact": "Continuation_Control_Under_Replay_Verifiable_Evidence.pdf",
+  "decision": "PASS",
+  "decision_precedence": "HALT > INCOMPLETE > PASS",
+  "status": "READY_FOR_PUBLICATION",
+  "timestamp_utc": "20260328T090018Z"
+}
